@@ -142,11 +142,11 @@ To delete songs, hover the mouse over the album cover; two buttons will appear:
 
 The aim of the game is to try and guess the random song from a selection across 5 levels:
 
-- **Very Easy**: 0.1 sec
-- **Easy**: 0.5 sec
+- **Very Difficult**: 0.1 sec
+- **Difficult**: 0.5 sec
 - **Medium**: 1 sec
-- **Difficult**: 5 sec
-- **Very Difficult**: 10 sec
+- **Easy**: 5 sec
+- **Very Easy**: 10 sec
 
 The player can skip to the next level or try to guess the song (each option updates the player’s score in real time. The number of points awarded can be adjusted in the game settings).
 
